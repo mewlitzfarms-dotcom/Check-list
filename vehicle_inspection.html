@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pre-Start / Pre-Use LDV Checklist</title>
+    
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png">
+    <link rel="manifest" href="favicon/site.webmanifest">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('sw.js').then(registration => {
+                    console.log('ServiceWorker registration successful with scope: ', registration.scope);
+                }, err => {
+                    console.log('ServiceWorker registration failed: ', err);
+                });
+            });
+        }
+    </script>
+</head>
+<body>
+
+<div class="form-container">
+    <form id="inspection-form" method="POST">
+        
+        <div class="header">
+            <h1>Grunwalds Car and Truck Services (Pty) Ltd</h1>
+            <h2>Grunwalds | Field Services</h2>
+            <p class="header-contact">
+                Tel: (014) 592 0343 | Fax: (014) 592 9436<br>
+                14 Lucas Street, Rustenburg | VAT Reg No: 4049239586
+            </p>
+            <div class="header-booklet">
+                PRE-START / PRE-USE: LDV &mdash; Check Sheet No: 05903
+            </div>
+        </div>
+
+        <div class="metadata-grid">
+            <div class="form-group">
+                <label for="site">Point of Operation / Site</label>
+                <input type="text" id="site" name="site" required>
+            </div>
+            <div class="form-group">
+                <label for="description">Vehicle Description</label>
+                <input type="text" id="description" name="description" required>
+            </div>
+            <div class="form-group">
+                <label for="technician">Technician's Name</label>
+                <input type="text" id="technician" name="technician" required>
+            </div>
+            <div class="form-group">
+                <label for="registration">Registration</label>
+                <input type="text" id="registration" name="registration" required>
+            </div>
+            <div class="form-group">
+                <label for="datetime">Date & Time</label>
+                <input type="datetime-local" id="datetime" name="datetime" required>
+            </div>
+            <div class="form-group">
+                <label for="odometer">Odometer Reading</label>
+                <input type="number" id="odometer" name="odometer" required>
+            </div>
+        </div>
+
+        <div class="section-title">1. Wheel Check</div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Item</th>
+                    <th>GO</th>
+                    <th>NO GO</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>Tyres</td><td><input type="radio" name="tyres" value="go" required></td><td><input type="radio" name="tyres" value="no-go"></td></tr>
+                <tr><td>Wheel nuts/studs</td><td><input type="radio" name="wheel_nuts" value="go" required></td><td><input type="radio" name="wheel_nuts" value="no-go"></td></tr>
+                <tr><td>Safety triangle/markers</td><td><input type="radio" name="safety_triangle" value="go" required></td><td><input type="radio" name="safety_triangle" value="no-go"></td></tr>
+                <tr><td>Spare Tyre</td><td><input type="radio" name="spare_tyre" value="go" required></td><td><input type="radio" name="spare_tyre" value="no-go"></td></tr>
+            </tbody>
+        </table>
+
+        <div class="section-title">2. Engine Check</div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Item</th>
+                    <th>GO</th>
+                    <th>NO GO</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>Fuel</td><td><input type="radio" name="fuel" value="go" required></td><td><input type="radio" name="fuel" value="no-go"></td></tr>
+                <tr><td>Engine oil level/leaks</td><td><input type="radio" name="oil_level" value="go" required></td><td><input type="radio" name="oil_level" value="no-go"></td></tr>
+                <tr><td>Coolant level/leaks</td><td><input type="radio" name="coolant_level" value="go" required></td><td><input type="radio" name="coolant_level" value="no-go"></td></tr>
+                <tr><td>Water level/leaks</td><td><input type="radio" name="water_level" value="go" required></td><td><input type="radio" name="water_level" value="no-go"></td></tr>
+                <tr><td>Battery water levels & connections</td><td><input type="radio" name="battery" value="go" required></td><td><input type="radio" name="battery" value="no-go"></td></tr>
+                <tr><td>Windscreen/wipers</td><td><input type="radio" name="wipers" value="go" required></td><td><input type="radio" name="wipers" value="no-go"></td></tr>
+                <tr><td>Windshield washer fluid</td><td><input type="radio" name="washer_fluid" value="go" required></td><td><input type="radio" name="washer_fluid" value="no-go"></td></tr>
+                <tr><td>Transmission fluid</td><td><input type="radio" name="transmission_fluid" value="go" required></td><td><input type="radio" name="transmission_fluid" value="no-go"></td></tr>
+                <tr><td>Power steering fluid</td><td><input type="radio" name="steering_fluid" value="go" required></td><td><input type="radio" name="steering_fluid" value="no-go"></td></tr>
+                <tr><td>Gauges operational</td><td><input type="radio" name="gauges" value="go" required></td><td><input type="radio" name="gauges" value="no-go"></td></tr>
+                <tr><td>Seat Belts</td><td><input type="radio" name="seat_belts" value="go" required></td><td><input type="radio" name="seat_belts" value="no-go"></td></tr>
+                <tr><td>No engine lights showing</td><td><input type="radio" name="engine_lights" value="go" required></td><td><input type="radio" name="engine_lights" value="no-go"></td></tr>
+                <tr><td>Odd Engine/mechanical sounds</td><td><input type="radio" name="engine_sounds" value="go" required></td><td><input type="radio" name="engine_sounds" value="no-go"></td></tr>
+            </tbody>
+        </table>
+
+        <div class="section-title">3. Lights / Mirrors / Hooter Check</div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Item</th>
+                    <th>GO</th>
+                    <th>NO GO</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>Headlights</td><td><input type="radio" name="headlights" value="go" required></td><td><input type="radio" name="headlights" value="no-go"></td></tr>
+                <tr><td>Taillights</td><td><input type="radio" name="taillights" value="go" required></td><td><input type="radio" name="taillights" value="no-go"></td></tr>
+                <tr><td>Indicators</td><td><input type="radio" name="indicators" value="go" required></td><td><input type="radio" name="indicators" value="no-go"></td></tr>
+                <tr><td>Hazard lights</td><td><input type="radio" name="hazards" value="go" required></td><td><input type="radio" name="hazards" value="no-go"></td></tr>
+                <tr><td>Rotating light</td><td><input type="radio" name="rotating_light" value="go" required></td><td><input type="radio" name="rotating_light" value="no-go"></td></tr>
+                <tr><td>Hooter</td><td><input type="radio" name="hooter" value="go" required></td><td><input type="radio" name="hooter" value="no-go"></td></tr>
+                <tr><td>Reverse hooter</td><td><input type="radio" name="reverse_hooter" value="go" required></td><td><input type="radio" name="reverse_hooter" value="no-go"></td></tr>
+                <tr><td>Mirrors</td><td><input type="radio" name="mirrors" value="go" required></td><td><input type="radio" name="mirrors" value="no-go"></td></tr>
+            </tbody>
+        </table>
+
+        <div class="section-title">4. Body / Doors / Windows Check</div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Item</th>
+                    <th>GO</th>
+                    <th>NO GO</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>Front left</td><td><input type="radio" name="front_left" value="go" required></td><td><input type="radio" name="front_left" value="no-go"></td></tr>
+                <tr><td>Left side</td><td><input type="radio" name="left_side" value="go" required></td><td><input type="radio" name="left_side" value="no-go"></td></tr>
+                <tr><td>Rear left</td><td><input type="radio" name="rear_left" value="go" required></td><td><input type="radio" name="rear_left" value="no-go"></td></tr>
+                <tr><td>Front right</td><td><input type="radio" name="front_right" value="go" required></td><td><input type="radio" name="front_right" value="no-go"></td></tr>
+                <tr><td>Right Side</td><td><input type="radio" name="right_side" value="go" required></td><td><input type="radio" name="right_side" value="no-go"></td></tr>
+                <tr><td>Rear right</td><td><input type="radio" name="rear_right" value="go" required></td><td><input type="radio" name="rear_right" value="no-go"></td></tr>
+                <tr><td>Front</td><td><input type="radio" name="front_body" value="go" required></td><td><input type="radio" name="front_body" value="no-go"></td></tr>
+                <tr><td>Back</td><td><input type="radio" name="back_body" value="go" required></td><td><input type="radio" name="back_body" value="no-go"></td></tr>
+                <tr><td>Tow hitch</td><td><input type="radio" name="tow_hitch" value="go" required></td><td><input type="radio" name="tow_hitch" value="no-go"></td></tr>
+            </tbody>
+        </table>
+
+        <div class="section-title">5. Brakes Check</div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Item</th>
+                    <th>GO</th>
+                    <th>NO GO</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>Park/emergency brake (hand)</td><td><input type="radio" name="hand_brake" value="go" required></td><td><input type="radio" name="hand_brake" value="no-go"></td></tr>
+                <tr><td>Neutral brakes</td><td><input type="radio" name="neutral_brakes" value="go" required></td><td><input type="radio" name="neutral_brakes" value="no-go"></td></tr>
+                <tr><td>Service brakes</td><td><input type="radio" name="service_brakes" value="go" required></td><td><input type="radio" name="service_brakes" value="no-go"></td></tr>
+            </tbody>
+        </table>
+
+        <div class="section-title">6. Miscellaneous</div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Item</th>
+                    <th>GO</th>
+                    <th>NO GO</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>Fire extinguisher</td><td><input type="radio" name="fire_ext" value="go" required></td><td><input type="radio" name="fire_ext" value="no-go"></td></tr>
+                <tr><td>Stop blocks</td><td><input type="radio" name="stop_blocks" value="go" required></td><td><input type="radio" name="stop_blocks" value="no-go"></td></tr>
+                <tr><td>Buggy whip</td><td><input type="radio" name="buggy_whip" value="go" required></td><td><input type="radio" name="buggy_whip" value="no-go"></td></tr>
+                <tr><td>Triangle</td><td><input type="radio" name="misc_triangle" value="go" required></td><td><input type="radio" name="misc_triangle" value="no-go"></td></tr>
+                <tr><td>First aid kit</td><td><input type="radio" name="first_aid" value="go" required></td><td><input type="radio" name="first_aid" value="no-go"></td></tr>
+                <tr><td>Mine entrance permit on w/s</td><td><input type="radio" name="mine_permit" value="go" required></td><td><input type="radio" name="mine_permit" value="no-go"></td></tr>
+                <tr><td>Drivers licence</td><td><input type="radio" name="drivers_licence" value="go" required></td><td><input type="radio" name="drivers_licence" value="no-go"></td></tr>
+                <tr><td>Pit licence</td><td><input type="radio" name="pit_licence" value="go" required></td><td><input type="radio" name="pit_licence" value="no-go"></td></tr>
+            </tbody>
+        </table>
+
+        <div class="section-title">Action Report</div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Question</th>
+                    <th>YES</th>
+                    <th>NO</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>Have you fixed the problem?</td><td><input type="radio" name="fixed_prob" value="yes" required></td><td><input type="radio" name="fixed_prob" value="no"></td></tr>
+                <tr><td>Have you reported the problem?</td><td><input type="radio" name="reported_prob" value="yes" required></td><td><input type="radio" name="reported_prob" value="no"></td></tr>
+                <tr><td>Is the vehicle operational?</td><td><input type="radio" name="operational" value="yes" required></td><td><input type="radio" name="operational" value="no"></td></tr>
+            </tbody>
+        </table>
+
+        <div class="alert-box">
+            <strong>Instruction:</strong> If you have noted a problem, repair the vehicle if you are able and permitted to do so. Otherwise, secure the vehicle in a safe location for repairs and immediately advise your supervisor/manager.
+        </div>
+
+        <div class="form-group" style="margin-bottom: 20px;">
+            <label for="action_taken">Action Taken & Completion Date</label>
+            <textarea id="action_taken" name="action_taken" placeholder="Detail any actions taken here..."></textarea>
+        </div>
+
+        <div class="form-group">
+            <label for="comments">Comments</label>
+            <textarea id="comments" name="comments" placeholder="Additional comments..."></textarea>
+        </div>
+
+        <div class="signature-grid">
+            <div class="form-group">
+                <label for="eng_signature">ENG. F/M Electronic Signature / Name</label>
+                <input type="text" id="eng_signature" name="eng_signature" required>
+            </div>
+            <div class="form-group">
+                <label for="operator_signature">Operator's Electronic Signature / Name</label>
+                <input type="text" id="operator_signature" name="operator_signature" required>
+            </div>
+        </div>
+
+        <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        <button type="submit" class="submit-btn">Submit Inspection Form</button>
+    </form>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
